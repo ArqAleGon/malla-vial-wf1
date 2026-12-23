@@ -1,0 +1,67 @@
+﻿UE;WF malla vial;Codigos TAR;Tipo enlace;Estado enlace;Filas TAR unicas;Condicion TAR;Area EP m2;Area disponible m2;Area sin predios nuevos m2;Observaciones
+233;WF6;233;direct;validated;8;pending;36835.06;0;36594.53;Código, apoyos y abscisas contrastados con malla vial. 
+234;WF6;234;direct;validated;8;pending;33427.5;0;33427.5;Código, apoyos y abscisas contrastados con malla vial. 
+235;WF6;235;direct;validated;8;pending;35576.4;0;35367.92;Código, apoyos y abscisas contrastados con malla vial. 
+236;WF6;236;direct;validated;8;pending;26205.66;0;25704.05;Código, apoyos y abscisas contrastados con malla vial. 
+237;WF6;237;direct;validated;8;pending;16770.01;0;15870.03;Código, apoyos y abscisas contrastados con malla vial. 
+238;WF6;238;direct;validated;8;pending;10949.99;0;10828.64;Código, apoyos y abscisas contrastados con malla vial. 
+239;WF6;239;direct;linked_with_observations;8;pending;26495.08;0;26469.11;Código, apoyos y abscisas contrastados con malla vial. Los extremos TAR incluyen apoyos asignados a otra UE EP en malla vial: 238.
+240;WF6;240;direct;validated;8;pending;16335.51;0;16335.51;Código, apoyos y abscisas contrastados con malla vial. 
+241;WF6;241;direct;validated;8;pending;22057.89;0;21696.0;Código, apoyos y abscisas contrastados con malla vial. 
+242;WF6;242;direct;validated;8;pending;24225.84;0;23271.04;Código, apoyos y abscisas contrastados con malla vial. 
+243;WF6;243;direct;validated;8;pending;19630.56;0;19458.72;Código, apoyos y abscisas contrastados con malla vial. 
+244;WF5;244;direct;validated;8;pending;29636.5;0;29351.23;Código, apoyos y abscisas contrastados con malla vial. 
+245;WF5;245;direct;validated;8;pending;13540.33;0;13503.3;Código, apoyos y abscisas contrastados con malla vial. 
+246;WF5;246;direct;validated;8;pending;15345.15;0;15036.9;Código, apoyos y abscisas contrastados con malla vial. 
+247;WF5;247;direct;validated;8;pending;14612.6;0;14612.6;Código, apoyos y abscisas contrastados con malla vial. 
+248;WF5;248_A / 248_B;subcode;validated;16;pending;32781.69;0;32621.23;Código, apoyos y abscisas contrastados con malla vial. 
+249;WF5;249;direct;validated;8;pending;12507.71;0;12488.05;Código, apoyos y abscisas contrastados con malla vial. 
+250;WF5;250;direct;validated;8;pending;37584.26;0;37032.04;Código, apoyos y abscisas contrastados con malla vial. 
+251;WF5;251;direct;validated;8;pending;11692.54;0;11271.93;Código, apoyos y abscisas contrastados con malla vial. 
+252;WF5;252;direct;validated;8;pending;11204.81;0;11198.77;Código, apoyos y abscisas contrastados con malla vial. 
+253;WF5;253;direct;validated;8;pending;24830.77;0;24823.68;Código, apoyos y abscisas contrastados con malla vial. 
+254;WF5;254;direct;validated;8;pending;10008.49;0;10008.49;Código, apoyos y abscisas contrastados con malla vial. 
+255;WF4;255;direct;validated;8;pending;33883.23;0;33883.23;Código, apoyos y abscisas contrastados con malla vial. 
+256;WF4;256;direct;validated;8;pending;17611.64;0;17611.64;Código, apoyos y abscisas contrastados con malla vial. 
+257;WF4;257;direct;validated;8;pending;9555.05;0;9497.86;Código, apoyos y abscisas contrastados con malla vial. 
+258;WF4;258;direct;validated;8;pending;20467.28;0;20433.34;Código, apoyos y abscisas contrastados con malla vial. 
+259;WF4;259;direct;validated;8;pending;30457.99;0;30457.99;Código, apoyos y abscisas contrastados con malla vial. 
+260;WF4;260_A / 260_B;subcode;validated;16;pending;27640.46;0;27640.46;Código, apoyos y abscisas contrastados con malla vial. 
+261;WF4;261;direct;validated;8;pending;33555.72;0;33555.72;Código, apoyos y abscisas contrastados con malla vial. 
+262;WF4;262;direct;validated;8;pending;30136.91;0;30124.67;Código, apoyos y abscisas contrastados con malla vial. 
+263;WF4;263;direct;validated;8;pending;13392.89;0;13296.22;Código, apoyos y abscisas contrastados con malla vial. 
+264;WF4;264;direct;linked_with_observations;8;pending;31009.22;0;31000.52;Código, apoyos y abscisas contrastados con malla vial. Vacío de 130 m entre las abscisas TAR de 265 y 264. No acredita disponibilidad.
+265;WF3 / WF4;265;direct;linked_with_observations;9;pending;49680.65;0;44175.43;Código, apoyos y abscisas contrastados con malla vial. Abscisa TAR no contiene S10-12 (K12+719). Vacío de 130 m entre las abscisas TAR de 265 y 264. No acredita disponibilidad.
+266;WF3;266;direct;validated;10;pending;35178.53;0;34674.95;Código, apoyos y abscisas contrastados con malla vial. 
+267;WF3;267;direct;validated;10;pending;34316.86;0;34316.86;Código, apoyos y abscisas contrastados con malla vial. 
+268;WF3;268;direct;validated;10;pending;30939.48;0;30936.98;Código, apoyos y abscisas contrastados con malla vial. 
+269;WF3;269;direct;validated;10;pending;26255.27;0;25307.91;Código, apoyos y abscisas contrastados con malla vial. 
+270;WF3;270;direct;validated;10;pending;24452.83;0;24312.42;Código, apoyos y abscisas contrastados con malla vial. 
+271;WF3;271;direct;validated;10;pending;11333.71;0;10992.98;Código, apoyos y abscisas contrastados con malla vial. 
+272;WF3;272;direct;validated;10;pending;51656.34;0;51656.34;Código, apoyos y abscisas contrastados con malla vial. 
+273;WF3;273;direct;validated;10;pending;28770.35;0;28692.65;Código, apoyos y abscisas contrastados con malla vial. 
+274;WF3;274;direct;validated;10;pending;15946.8;0;15946.8;Código, apoyos y abscisas contrastados con malla vial. 
+275;WF3;275;direct;validated;10;pending;50579.88;0;50541.74;Código, apoyos y abscisas contrastados con malla vial. 
+276;WF2;276;direct;validated;10;pending;45137.24;0;45137.24;Código, apoyos y abscisas contrastados con malla vial. 
+277;WF2;277;direct;validated;10;pending;33763.77;0;33763.77;Código, apoyos y abscisas contrastados con malla vial. 
+278;WF2;278;direct;validated;10;pending;21499.19;0;21499.19;Código, apoyos y abscisas contrastados con malla vial. 
+279;WF2;279;direct;validated;10;pending;24082.33;0;24082.33;Código, apoyos y abscisas contrastados con malla vial. 
+280;WF2;281-280;shared;validated;10;pending;17687.04;0;16918.83;Registro TAR conjunto: las cantidades y el avance no están desagregados por UE. 
+281;WF2;281-280;shared;validated;10;pending;19914.66;0;19914.66;Registro TAR conjunto: las cantidades y el avance no están desagregados por UE. 
+282;WF2;282;direct;validated;10;pending;38798.48;0;38659.56;Código, apoyos y abscisas contrastados con malla vial. 
+283;WF2;283;direct;validated;10;pending;14480.9;0;14480.9;Código, apoyos y abscisas contrastados con malla vial. 
+284;WF2;284;direct;validated;10;pending;20197.99;0;20197.99;Código, apoyos y abscisas contrastados con malla vial. 
+285;WF2;285;direct;validated;10;pending;24177.38;0;24177.38;Código, apoyos y abscisas contrastados con malla vial. 
+286;WF2;286;direct;linked_with_observations;10;pending;21609.36;0;21609.36;Código, apoyos y abscisas contrastados con malla vial. WF TAR WF1 difiere del WF de los apoyos en malla vial: WF2.
+287;WF1;287;direct;linked_with_observations;10;pending;15391.39;0;15391.39;Código, apoyos y abscisas contrastados con malla vial. Los extremos TAR incluyen apoyos asignados a otra UE EP en malla vial: 288.
+288;WF1;288;direct;validated;10;pending;14573.53;0;14573.53;Código, apoyos y abscisas contrastados con malla vial. 
+289;WF1;290-289;shared;validated;10;pending;15401.21;0;15401.21;Registro TAR conjunto: las cantidades y el avance no están desagregados por UE. 
+290;WF1;290-289;shared;validated;10;pending;8592.9;0;8592.9;Registro TAR conjunto: las cantidades y el avance no están desagregados por UE. 
+291;WF1;291;direct;linked_with_observations;10;pending;9471.71;0;9471.71;Código, apoyos y abscisas contrastados con malla vial. Solape de 160 m entre las abscisas TAR de 292 y 291. No acredita disponibilidad.
+292;WF1;292;direct;linked_with_observations;10;pending;14986.07;0;14986.07;Código, apoyos y abscisas contrastados con malla vial. Solape de 160 m entre las abscisas TAR de 292 y 291. No acredita disponibilidad.
+293;WF1;293;direct;validated;10;pending;19192.89;0;19192.89;Código, apoyos y abscisas contrastados con malla vial. 
+294;WF1;;none;missing_source;0;unknown;7786.13;0;7786.13;"Sin registros TAR para esta UE; ausencia de registro no acredita actividad inexistente. "
+295;WF1;;none;missing_source;0;unknown;11862.54;0;11862.54;"Sin registros TAR para esta UE; ausencia de registro no acredita actividad inexistente. "
+296;WF1;;none;missing_source;0;unknown;11315.05;0;11315.05;"Sin registros TAR para esta UE; ausencia de registro no acredita actividad inexistente. "
+297;WF1;;none;missing_source;0;unknown;10489.67;0;10489.67;"Sin registros TAR para esta UE; ausencia de registro no acredita actividad inexistente. "
+298;WF1;;none;missing_source;0;unknown;9019.87;0;9019.87;"Sin registros TAR para esta UE; ausencia de registro no acredita actividad inexistente. "

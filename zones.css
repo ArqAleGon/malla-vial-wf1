@@ -1,0 +1,51 @@
+/* Zone A keeps navigation and geography; Zone B keeps the full scrollable matrix. */
+@media(min-width:801px){
+ #territorio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:9px;position:relative}
+ #territorio>.workspace{display:contents}
+ #territorio .map-panel{grid-column:1;grid-row:1}
+ #territorio>.linear-panel{grid-column:2;grid-row:1;margin:0}
+ #territorio .inspector{display:none;position:absolute;right:8px;top:60px;bottom:10px;width:300px;max-height:none;z-index:30;box-shadow:0 8px 35px #0009}
+ #territorio .inspector.is-open{display:flex}
+ .map-panel>.panel-heading{flex-wrap:wrap;gap:5px;padding:7px}
+ .map-panel>.panel-heading h2{width:100%;font-size:14px}
+ .map-panel>.panel-heading>.buttons{width:100%;flex-wrap:wrap;gap:4px}
+ .linear-panel>.panel-heading{flex-wrap:wrap;gap:5px}
+ .linear-panel>.panel-heading h2{font-size:14px;flex:1}
+ .linear-panel .legend{flex-wrap:wrap;white-space:normal;gap:5px 10px;padding:5px 8px;font-size:10px}
+ .matrix .rowname{width:175px;min-width:175px;max-width:175px;font-size:11px}
+ .matrix .headcell,.matrix td{width:66px;min-width:66px;max-width:66px}
+ .matrix .headlabel{font-size:10px}
+ .matrix-status{flex-wrap:wrap;font-size:10px;gap:4px}
+ .matrix-status>span:first-child{width:100%}
+ .territory-legend{flex-wrap:wrap;white-space:normal;font-size:10px}
+}
+.zone-letter{display:inline-grid;place-items:center;width:22px;height:22px;border:1px solid #78c9ef;border-radius:4px;color:#b9e8ff;background:#1c3e50;margin-right:6px;font-family:Arial}
+.trace-toolbar{display:flex;align-items:center;gap:8px;padding:7px 9px;border-bottom:1px solid #304b5c;background:#142b39;flex-shrink:0;font-size:12px;flex-wrap:wrap}
+.trace-toolbar label{display:flex;align-items:center;gap:6px;flex:1;min-width:0}.trace-toolbar select{font-size:12px;flex:1;min-width:160px;max-width:240px}
+.comparison-summary{display:flex;align-items:center;gap:5px 10px;flex-wrap:wrap;padding:7px 9px;border-bottom:1px solid #456578;font-size:12px;background:#142b39;flex-shrink:0}
+.comparison-summary strong{width:100%;color:#d8efff}.comparison-summary .cmp-released{color:#6fe3a0}.comparison-summary .cmp-pending{color:#ffe07d}.comparison-summary .cmp-unclear{color:#ceb1ff}
+.comparison-summary small{width:100%;font-size:10px;line-height:1.4;color:#b5cbd8}.comparison-summary button{margin-left:auto}
+.pan-pad{position:absolute;bottom:28px;right:10px;display:grid;grid-template-columns:28px 28px 28px;grid-template-rows:28px 28px 28px;gap:2px;background:#0c1922d9;border:1px solid #456578;border-radius:6px;padding:3px}
+.pan-pad button{padding:0;min-height:28px;font-size:17px;background:#183545}.pan-pad [data-pan=n]{grid-column:2}.pan-pad [data-pan=w]{grid-column:1;grid-row:2}.pan-pad [data-pan=e]{grid-column:3;grid-row:2}.pan-pad [data-pan=s]{grid-column:2;grid-row:3}.pan-pad #map-focus{grid-column:2;grid-row:2;font-size:16px}
+.row-comparison-active #territory-text{opacity:.5}.row-comparison-active #ue-ep,.row-comparison-active #ue-mv{opacity:.12}.row-comparison-active #ue-labels{opacity:.3}
+.category-lane-label{font-family:Arial;font-weight:bold;paint-order:stroke;stroke:#091822;stroke-linejoin:round;fill:#fff;pointer-events:none}
+.row-trace.comparison-trace:hover,.row-trace.comparison-trace:focus-visible{stroke-width:8}.row-trace.comparison-muted{opacity:.45}
+.matrix .compare-focused .rowname{box-shadow:inset 4px 0 #8fddff;background:#244f67}
+.comparison-table{width:100%;border-collapse:collapse;font-size:12px}.comparison-table th,.comparison-table td{padding:7px;text-align:left;border-bottom:1px solid #355064;vertical-align:top}.comparison-table small{display:block;color:#b1c7d5}.comparison-table button{font-size:11px;min-height:24px}
+@media(max-width:1100px) and (min-width:801px){.matrix .rowname{width:145px;min-width:145px;max-width:145px}.map-panel .buttons button{font-size:11px;padding:4px 6px}.linear-panel>.panel-heading h2{font-size:12px}.trace-toolbar label{font-size:11px}.trace-toolbar select{font-size:11px;min-width:130px}.map-panel .panel-heading h2{font-size:12px}}
+@media(max-width:800px){.zone-letter{width:18px;height:18px}.trace-toolbar{padding:5px;font-size:11px;gap:4px}.trace-toolbar select{font-size:11px;min-width:150px;max-width:none}.comparison-summary{font-size:11px;padding:5px;gap:3px 8px}.comparison-summary small{font-size:9px}.pan-pad{bottom:27px;right:5px}.linear-panel .panel-heading h2{max-width:none}.map-panel>.panel-heading h2{display:none}.trace-toolbar button{font-size:10px}.linear-panel .legend{display:flex;flex-wrap:wrap;gap:4px 10px}}
+
+.worked-parcel{fill:#36d7ed;fill-opacity:.12;stroke:#36d7ed;stroke-width:1.6;stroke-dasharray:4 2;cursor:pointer;pointer-events:all}.worked-parcel:hover,.worked-parcel:focus{fill-opacity:.4;stroke-width:3}
+.design-boundary{fill:none;stroke:#f1a968;stroke-width:1.8;stroke-dasharray:8 4 2 4;pointer-events:stroke;cursor:pointer}
+.worked-key,.design-key{display:inline-block;width:15px;height:9px;border:2px dashed #36d7ed;background:#36d7ed22}.design-key{border-color:#f1a968;background:none}
+#worked-controls>label{display:flex;gap:6px;margin:7px 0;align-items:center}#worked-controls>label:has(input[type=search]){display:block}#worked-search{width:100%;margin-top:4px}#worked-results{display:grid;gap:4px;margin-top:6px}#worked-results button{text-align:left;font-size:11px}
+
+#all-categories[aria-pressed=true]{background:#26596b;border-color:#7ae4fd;color:#fff}.row-trace.comparison-muted{opacity:.75}
+.category-comparison.availability-active #row-progress-status{display:block!important}.category-comparison.availability-active #markers,.category-comparison.availability-active #map-labels,.category-comparison.availability-active #selected-marker{opacity:1;pointer-events:auto}.category-comparison #availability-layer{opacity:.35}
+.category-comparison.availability-active #ep-map-scope{display:none}.category-comparison.availability-active #map-scope{display:inline}
+@media(max-width:800px){#all-categories{max-width:145px;white-space:normal;line-height:1.15;font-size:9px}.map-panel .buttons{flex-wrap:wrap}}
+
+.row-trace.comparison-trace:hover,.row-trace.comparison-trace:focus-visible{stroke-width:1.2}.ep-evidence-note{color:#bed3e0}.ep-network-table{width:100%;border-collapse:collapse}.ep-network-table td,.ep-network-table th{padding:7px;border-bottom:1px solid #355064;text-align:left}.ep-network-table small{display:block}
+
+.row-progress-active #territory-names,.row-progress-active #territory-piles{display:none}
+.row-progress-active .pile-name{display:none}

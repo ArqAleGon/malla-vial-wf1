@@ -1,0 +1,7281 @@
+{
+  "meta": {
+    "title": "Predios trabajados · SUP-MEM26-0771",
+    "importedAt": "2026-12-17T17:24:26.001814+00:00",
+    "source": "Fw__PREDIOS_TRABAJADOS_.zip",
+    "sha256": "6ec2a2cab0ebf8cb402dcd5b4b41ba9066b7d6e80a7076103306b9991137c4e4",
+    "sources": [
+      {
+        "entry": "Shape.zip",
+        "sha256": "241423021daecac7909c1c326676288604b19d1cd65a8fb1722dd5245c049f35"
+      },
+      {
+        "entry": "SUP-MEM26-0771.kmz",
+        "sha256": "5eede5179f52d64b351a104bbdc000f75fc6d9d17c804fcc775d73ae8d6978c9"
+      }
+    ],
+    "crs": "PROJCS[\"PCS_CartMAGBOG\",GEOGCS[\"GCS_CartMAGBOG\",DATUM[\"GCS_CartMAGBOG\",SPHEROID[\"GRS80 Modificado\",6380687.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",92334.879],PARAMETER[\"False_Northing\",109320.965],PARAMETER[\"Central_Meridian\",-74.14659166666667],PARAMETER[\"Scale_Factor\",1.0],PARAMETER[\"Latitude_Of_Origin\",4.6804861111111],UNIT[\"Meter\",1.0]]",
+    "summary": {
+      "previousRecords": 149,
+      "workedRecords": 226,
+      "designLimitRecords": 24,
+      "exactGeometryMatches": 143,
+      "withPreviousOverlap": 145,
+      "withoutPreviousOverlap": 81,
+      "previousRecordsNotOverlapped": 4,
+      "newCoverageM2": 9529.751729049796,
+      "overlapCoverageM2": 130733.66224364947,
+      "maxShpKmzDifferenceM": 4.321502333802773e-09,
+      "missingDispositionRecords": 226,
+      "missingProgressRecords": 226
+    },
+    "note": "Fuente complementaria: conserva 226 ID únicos y 24 registros de límite de diseño. No sustituye los 149 predios adicionales ni declara su adquisición, disposición o avance. Coincidencia y superposición geométrica no establecen identidad predial. Límite de diseño separado del límite de intervención L1MB. No se infiere liberación operativa por el nombre del ZIP."
+  },
+  "records": [
+    {
+      "id": "1802",
+      "sourceRecord": 1,
+      "areaM2": 200.770815139466,
+      "insideInterventionM2": 42.54663852367737,
+      "overlaps": [
+        {
+          "previousId": "PA-001",
+          "areaM2": 200.770815139466,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-001"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1803",
+      "sourceRecord": 2,
+      "areaM2": 1011.9675614847428,
+      "insideInterventionM2": 133.77557598057973,
+      "overlaps": [
+        {
+          "previousId": "PA-002",
+          "areaM2": 1011.9675614847428,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-002"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1799",
+      "sourceRecord": 3,
+      "areaM2": 6419.312825744149,
+      "insideInterventionM2": 172.6848600737553,
+      "overlaps": [
+        {
+          "previousId": "PA-003",
+          "areaM2": 6419.31282574415,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-003"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1813",
+      "sourceRecord": 4,
+      "areaM2": 2938.7817023087664,
+      "insideInterventionM2": 36.16396993480855,
+      "overlaps": [
+        {
+          "previousId": "PA-004",
+          "areaM2": 2938.781702308767,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-004"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1806",
+      "sourceRecord": 5,
+      "areaM2": 337.5329286943353,
+      "insideInterventionM2": 66.42439241440661,
+      "overlaps": [
+        {
+          "previousId": "PA-005",
+          "areaM2": 337.5329286943353,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-005"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1807",
+      "sourceRecord": 6,
+      "areaM2": 343.7030356051615,
+      "insideInterventionM2": 70.39235421922447,
+      "overlaps": [
+        {
+          "previousId": "PA-006",
+          "areaM2": 343.7030356051616,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-006"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1809",
+      "sourceRecord": 7,
+      "areaM2": 2600.7315955760846,
+      "insideInterventionM2": 394.8576717955748,
+      "overlaps": [
+        {
+          "previousId": "PA-007",
+          "areaM2": 2600.7315955760837,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-007"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1808",
+      "sourceRecord": 8,
+      "areaM2": 303.41512330506833,
+      "insideInterventionM2": 64.48953429497989,
+      "overlaps": [
+        {
+          "previousId": "PA-008",
+          "areaM2": 303.4151233050684,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-008"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1805",
+      "sourceRecord": 9,
+      "areaM2": 335.75965646389307,
+      "insideInterventionM2": 63.761749285357446,
+      "overlaps": [
+        {
+          "previousId": "PA-009",
+          "areaM2": 335.75965646389307,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-009"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1775",
+      "sourceRecord": 10,
+      "areaM2": 276.48106352824817,
+      "insideInterventionM2": 26.387323484141906,
+      "overlaps": [
+        {
+          "previousId": "PA-010",
+          "areaM2": 276.48106352824817,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-010"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1780",
+      "sourceRecord": 11,
+      "areaM2": 68.53781524154795,
+      "insideInterventionM2": 68.53781524154796,
+      "overlaps": [
+        {
+          "previousId": "PA-011",
+          "areaM2": 68.53781524154796,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-011"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1778",
+      "sourceRecord": 12,
+      "areaM2": 130.32010320310658,
+      "insideInterventionM2": 130.32010320310658,
+      "overlaps": [
+        {
+          "previousId": "PA-012",
+          "areaM2": 130.32010320310658,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-012"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1777",
+      "sourceRecord": 13,
+      "areaM2": 134.5500656537494,
+      "insideInterventionM2": 134.5500656537494,
+      "overlaps": [
+        {
+          "previousId": "PA-013",
+          "areaM2": 134.55006565374944,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-013"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1779",
+      "sourceRecord": 14,
+      "areaM2": 123.36772078726682,
+      "insideInterventionM2": 123.36772078726682,
+      "overlaps": [
+        {
+          "previousId": "PA-014",
+          "areaM2": 123.36772078726682,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-014"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1800",
+      "sourceRecord": 15,
+      "areaM2": 2036.2829114925669,
+      "insideInterventionM2": 5.431638139334567,
+      "overlaps": [
+        {
+          "previousId": "PA-015",
+          "areaM2": 2036.2829114925667,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-015"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1835",
+      "sourceRecord": 16,
+      "areaM2": 368.0168304059445,
+      "insideInterventionM2": 51.12750689015401,
+      "overlaps": [
+        {
+          "previousId": "PA-016",
+          "areaM2": 368.0168304059446,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-016"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1834",
+      "sourceRecord": 17,
+      "areaM2": 181.05363732884823,
+      "insideInterventionM2": 31.606727234592057,
+      "overlaps": [
+        {
+          "previousId": "PA-017",
+          "areaM2": 181.05363732884825,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-017"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1836",
+      "sourceRecord": 18,
+      "areaM2": 390.3358129483693,
+      "insideInterventionM2": 50.50604667574429,
+      "overlaps": [
+        {
+          "previousId": "PA-018",
+          "areaM2": 390.3358129483694,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-018"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1833",
+      "sourceRecord": 19,
+      "areaM2": 220.9059217414489,
+      "insideInterventionM2": 25.455616379812987,
+      "overlaps": [
+        {
+          "previousId": "PA-019",
+          "areaM2": 220.90592174144894,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-019"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1837",
+      "sourceRecord": 20,
+      "areaM2": 668.1855482276054,
+      "insideInterventionM2": 29.036691448869217,
+      "overlaps": [
+        {
+          "previousId": "PA-020",
+          "areaM2": 668.1855482276055,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-020"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1838",
+      "sourceRecord": 21,
+      "areaM2": 393.4880724412245,
+      "insideInterventionM2": 103.37469086747845,
+      "overlaps": [
+        {
+          "previousId": "PA-021",
+          "areaM2": 393.4880724412242,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-021"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1797",
+      "sourceRecord": 22,
+      "areaM2": 834.627195217799,
+      "insideInterventionM2": 204.47281696264733,
+      "overlaps": [
+        {
+          "previousId": "PA-022",
+          "areaM2": 834.6271952177988,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-022"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1784",
+      "sourceRecord": 23,
+      "areaM2": 29.949211012308677,
+      "insideInterventionM2": 20.792254918022767,
+      "overlaps": [
+        {
+          "previousId": "PA-023",
+          "areaM2": 29.949211012308677,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-023"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1783",
+      "sourceRecord": 24,
+      "areaM2": 2373.082216630973,
+      "insideInterventionM2": 157.05439573021297,
+      "overlaps": [
+        {
+          "previousId": "PA-024",
+          "areaM2": 2373.0822166309736,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-024"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1785",
+      "sourceRecord": 25,
+      "areaM2": 44.255127359993764,
+      "insideInterventionM2": 32.61145468224111,
+      "overlaps": [
+        {
+          "previousId": "PA-025",
+          "areaM2": 44.255127359993764,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-025"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1810",
+      "sourceRecord": 26,
+      "areaM2": 187.59763885712056,
+      "insideInterventionM2": 43.58631167427343,
+      "overlaps": [
+        {
+          "previousId": "PA-026",
+          "areaM2": 187.59763885712056,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-026"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1817",
+      "sourceRecord": 27,
+      "areaM2": 104.44760912102788,
+      "insideInterventionM2": 54.66229031575435,
+      "overlaps": [
+        {
+          "previousId": "PA-027",
+          "areaM2": 104.44760912102787,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-027"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1801",
+      "sourceRecord": 28,
+      "areaM2": 255.9077279403296,
+      "insideInterventionM2": 33.93807559439379,
+      "overlaps": [
+        {
+          "previousId": "PA-028",
+          "areaM2": 255.9077279403296,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-028"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1814",
+      "sourceRecord": 29,
+      "areaM2": 449.73873261074095,
+      "insideInterventionM2": 57.60920111952577,
+      "overlaps": [
+        {
+          "previousId": "PA-029",
+          "areaM2": 449.73873261074084,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-029"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1815",
+      "sourceRecord": 30,
+      "areaM2": 592.4181805010976,
+      "insideInterventionM2": 84.1945266097588,
+      "overlaps": [
+        {
+          "previousId": "PA-030",
+          "areaM2": 592.4181805010976,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-030"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1816",
+      "sourceRecord": 31,
+      "areaM2": 158.20505649445468,
+      "insideInterventionM2": 53.04473949190326,
+      "overlaps": [
+        {
+          "previousId": "PA-031",
+          "areaM2": 158.20505649445468,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-031"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1831",
+      "sourceRecord": 32,
+      "areaM2": 1136.0539850491534,
+      "insideInterventionM2": 256.7891832508417,
+      "overlaps": [
+        {
+          "previousId": "PA-032",
+          "areaM2": 1136.0539850491534,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-032"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1842",
+      "sourceRecord": 33,
+      "areaM2": 2286.937024573401,
+      "insideInterventionM2": 96.91650693776731,
+      "overlaps": [
+        {
+          "previousId": "PA-033",
+          "areaM2": 2286.9370245734003,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-033"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1828",
+      "sourceRecord": 34,
+      "areaM2": 906.2686951144873,
+      "insideInterventionM2": 45.45798800673995,
+      "overlaps": [
+        {
+          "previousId": "PA-034",
+          "areaM2": 906.268695114487,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-034"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1830",
+      "sourceRecord": 35,
+      "areaM2": 2527.8216259923206,
+      "insideInterventionM2": 197.08667981627838,
+      "overlaps": [
+        {
+          "previousId": "PA-035",
+          "areaM2": 2527.8216259923206,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-035"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1840",
+      "sourceRecord": 36,
+      "areaM2": 224.05744641519107,
+      "insideInterventionM2": 0.9247270124546376,
+      "overlaps": [
+        {
+          "previousId": "PA-036",
+          "areaM2": 224.057446415191,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-036"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1829",
+      "sourceRecord": 37,
+      "areaM2": 2030.537104721865,
+      "insideInterventionM2": 140.7199100092931,
+      "overlaps": [
+        {
+          "previousId": "PA-037",
+          "areaM2": 2030.5371047218648,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-037"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1726",
+      "sourceRecord": 38,
+      "areaM2": 15420.918232201822,
+      "insideInterventionM2": 770.9159137676484,
+      "overlaps": [
+        {
+          "previousId": "PA-038",
+          "areaM2": 15420.918232201819,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-038"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1781",
+      "sourceRecord": 39,
+      "areaM2": 155.95728255767818,
+      "insideInterventionM2": 148.25256646802978,
+      "overlaps": [
+        {
+          "previousId": "PA-039",
+          "areaM2": 155.95728255767818,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-039"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1782",
+      "sourceRecord": 40,
+      "areaM2": 149.843666484172,
+      "insideInterventionM2": 90.79722467947893,
+      "overlaps": [
+        {
+          "previousId": "PA-040",
+          "areaM2": 149.84366648417196,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-040"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1776",
+      "sourceRecord": 41,
+      "areaM2": 54.652582106545594,
+      "insideInterventionM2": 48.327236164536004,
+      "overlaps": [
+        {
+          "previousId": "PA-041",
+          "areaM2": 54.6525821065456,
+          "previousState": "Acuerdo en trámite de suscripción"
+        }
+      ],
+      "geometricMatches": [
+        "PA-041"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1727",
+      "sourceRecord": 42,
+      "areaM2": 149.34094127422821,
+      "insideInterventionM2": 0.003891854327632659,
+      "overlaps": [
+        {
+          "previousId": "PA-042",
+          "areaM2": 149.3409412742282,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-042"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1791",
+      "sourceRecord": 43,
+      "areaM2": 312.47401791425756,
+      "insideInterventionM2": 16.324553757367287,
+      "overlaps": [
+        {
+          "previousId": "PA-043",
+          "areaM2": 312.4740179142575,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-043"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1786",
+      "sourceRecord": 44,
+      "areaM2": 4239.858062639107,
+      "insideInterventionM2": 78.92173978534974,
+      "overlaps": [
+        {
+          "previousId": "PA-044",
+          "areaM2": 4239.858062639108,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-044"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1729",
+      "sourceRecord": 45,
+      "areaM2": 321.9420379329222,
+      "insideInterventionM2": 38.56278295642909,
+      "overlaps": [
+        {
+          "previousId": "PA-045",
+          "areaM2": 321.9420379329222,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-045"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1787",
+      "sourceRecord": 46,
+      "areaM2": 252.28855672176678,
+      "insideInterventionM2": 25.068021424308277,
+      "overlaps": [
+        {
+          "previousId": "PA-046",
+          "areaM2": 252.28855672176684,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-046"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1789",
+      "sourceRecord": 47,
+      "areaM2": 157.6819873741142,
+      "insideInterventionM2": 47.637530306845235,
+      "overlaps": [
+        {
+          "previousId": "PA-047",
+          "areaM2": 157.6819873741142,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-047"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1788",
+      "sourceRecord": 48,
+      "areaM2": 159.29704141071295,
+      "insideInterventionM2": 12.92275815952546,
+      "overlaps": [
+        {
+          "previousId": "PA-048",
+          "areaM2": 159.29704141071295,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-048"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1728",
+      "sourceRecord": 49,
+      "areaM2": 148.2800371410351,
+      "insideInterventionM2": 0.0012410148276924852,
+      "overlaps": [
+        {
+          "previousId": "PA-049",
+          "areaM2": 148.2800371410351,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-049"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1730",
+      "sourceRecord": 50,
+      "areaM2": 293.81948655182595,
+      "insideInterventionM2": 78.09654534830125,
+      "overlaps": [
+        {
+          "previousId": "PA-050",
+          "areaM2": 293.8194865518259,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-050"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1841",
+      "sourceRecord": 51,
+      "areaM2": 583.4997239445256,
+      "insideInterventionM2": 85.29334266267779,
+      "overlaps": [
+        {
+          "previousId": "PA-051",
+          "areaM2": 583.4997239445255,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-051"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1839",
+      "sourceRecord": 52,
+      "areaM2": 494.3860379310026,
+      "insideInterventionM2": 59.64805319522636,
+      "overlaps": [
+        {
+          "previousId": "PA-052",
+          "areaM2": 494.38603793100253,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-052"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1796",
+      "sourceRecord": 53,
+      "areaM2": 279.01819782730524,
+      "insideInterventionM2": 37.06412807226418,
+      "overlaps": [
+        {
+          "previousId": "PA-053",
+          "areaM2": 279.01819782730524,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-053"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1793",
+      "sourceRecord": 54,
+      "areaM2": 566.5906227190242,
+      "insideInterventionM2": 142.09129852044435,
+      "overlaps": [
+        {
+          "previousId": "PA-054",
+          "areaM2": 566.5906227190242,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-054"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1794",
+      "sourceRecord": 55,
+      "areaM2": 287.37910627447246,
+      "insideInterventionM2": 46.05520827431128,
+      "overlaps": [
+        {
+          "previousId": "PA-055",
+          "areaM2": 287.3791062744724,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-055"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1798",
+      "sourceRecord": 56,
+      "areaM2": 411.4055620908852,
+      "insideInterventionM2": 81.30792001114332,
+      "overlaps": [
+        {
+          "previousId": "PA-056",
+          "areaM2": 411.40556209088527,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-056"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1792",
+      "sourceRecord": 57,
+      "areaM2": 300.15604013236447,
+      "insideInterventionM2": 57.021498864295154,
+      "overlaps": [
+        {
+          "previousId": "PA-057",
+          "areaM2": 300.15604013236447,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-057"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1795",
+      "sourceRecord": 58,
+      "areaM2": 288.4357499487893,
+      "insideInterventionM2": 47.67584990041039,
+      "overlaps": [
+        {
+          "previousId": "PA-058",
+          "areaM2": 288.43574994878935,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-058"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1773",
+      "sourceRecord": 59,
+      "areaM2": 8693.409084848421,
+      "insideInterventionM2": 91.77207297893261,
+      "overlaps": [
+        {
+          "previousId": "PA-059",
+          "areaM2": 8693.409084848423,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-059"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1811",
+      "sourceRecord": 60,
+      "areaM2": 111.76771483320402,
+      "insideInterventionM2": 17.239052578125012,
+      "overlaps": [
+        {
+          "previousId": "PA-060",
+          "areaM2": 111.76771483320402,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-060"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1804",
+      "sourceRecord": 61,
+      "areaM2": 931.4189987297989,
+      "insideInterventionM2": 80.41550448518524,
+      "overlaps": [
+        {
+          "previousId": "PA-061",
+          "areaM2": 931.4189987297989,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-061"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1822",
+      "sourceRecord": 62,
+      "areaM2": 278.0028755870674,
+      "insideInterventionM2": 37.865373368439734,
+      "overlaps": [
+        {
+          "previousId": "PA-062",
+          "areaM2": 278.00287558706736,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-062"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1823",
+      "sourceRecord": 63,
+      "areaM2": 261.58590892683446,
+      "insideInterventionM2": 46.97637465621138,
+      "overlaps": [
+        {
+          "previousId": "PA-063",
+          "areaM2": 261.58590892683446,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-063"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1812",
+      "sourceRecord": 64,
+      "areaM2": 203.1198951918318,
+      "insideInterventionM2": 16.333935033224304,
+      "overlaps": [
+        {
+          "previousId": "PA-064",
+          "areaM2": 203.1198951918318,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-064"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1769",
+      "sourceRecord": 65,
+      "areaM2": 2023.6348486666443,
+      "insideInterventionM2": 13.988425740047617,
+      "overlaps": [
+        {
+          "previousId": "PA-065",
+          "areaM2": 2023.6348486666445,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-065"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1771",
+      "sourceRecord": 66,
+      "areaM2": 162.11196770932352,
+      "insideInterventionM2": 1.1743177408376033,
+      "overlaps": [
+        {
+          "previousId": "PA-066",
+          "areaM2": 162.1119677093235,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-066"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1770",
+      "sourceRecord": 67,
+      "areaM2": 179.2115476786492,
+      "insideInterventionM2": 0.1380483574030366,
+      "overlaps": [
+        {
+          "previousId": "PA-067",
+          "areaM2": 179.21154767864923,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-067"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1772",
+      "sourceRecord": 68,
+      "areaM2": 94.79932778638022,
+      "insideInterventionM2": 12.268158707666158,
+      "overlaps": [
+        {
+          "previousId": "PA-068",
+          "areaM2": 94.79932778638022,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-068"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1763",
+      "sourceRecord": 69,
+      "areaM2": 201.55131905201068,
+      "insideInterventionM2": 0.03727257914577854,
+      "overlaps": [
+        {
+          "previousId": "PA-069",
+          "areaM2": 201.5513190520106,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-069"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1764",
+      "sourceRecord": 70,
+      "areaM2": 158.38432344965327,
+      "insideInterventionM2": 1.9320628024533608,
+      "overlaps": [
+        {
+          "previousId": "PA-070",
+          "areaM2": 158.3843234496533,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-070"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1766",
+      "sourceRecord": 71,
+      "areaM2": 466.5669297942979,
+      "insideInterventionM2": 6.670288539909716,
+      "overlaps": [
+        {
+          "previousId": "PA-071",
+          "areaM2": 466.5669297942979,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-071"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1761",
+      "sourceRecord": 72,
+      "areaM2": 2890.2544897901303,
+      "insideInterventionM2": 2890.25185295306,
+      "overlaps": [
+        {
+          "previousId": "PA-072",
+          "areaM2": 2890.2544897901316,
+          "previousState": "Puesto a Disposición - Como EP"
+        },
+        {
+          "previousId": "PA-117",
+          "areaM2": 8.671972183208057,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-072"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1832",
+      "sourceRecord": 73,
+      "areaM2": 342.7291502303485,
+      "insideInterventionM2": 342.7291502303486,
+      "overlaps": [
+        {
+          "previousId": "PA-073",
+          "areaM2": 342.7291502303485,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-073"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1765",
+      "sourceRecord": 74,
+      "areaM2": 2392.72631877377,
+      "insideInterventionM2": 2.3257948064044114,
+      "overlaps": [
+        {
+          "previousId": "PA-074",
+          "areaM2": 2392.726318773769,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-074"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1824",
+      "sourceRecord": 75,
+      "areaM2": 313.2707688536612,
+      "insideInterventionM2": 45.28286106614498,
+      "overlaps": [
+        {
+          "previousId": "PA-075",
+          "areaM2": 313.2707688536612,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-075"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1821",
+      "sourceRecord": 76,
+      "areaM2": 220.06651838368728,
+      "insideInterventionM2": 28.78623185719021,
+      "overlaps": [
+        {
+          "previousId": "PA-076",
+          "areaM2": 220.06651838368734,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-076"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1825",
+      "sourceRecord": 77,
+      "areaM2": 226.31108725463213,
+      "insideInterventionM2": 23.868246287836165,
+      "overlaps": [
+        {
+          "previousId": "PA-077",
+          "areaM2": 226.31108725463213,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-077"
+      ],
+      "outsidePreviousCoverageM2": 1.4138352083048825e-12
+    },
+    {
+      "id": "1826",
+      "sourceRecord": 78,
+      "areaM2": 236.77789136202622,
+      "insideInterventionM2": 30.22004886812819,
+      "overlaps": [
+        {
+          "previousId": "PA-078",
+          "areaM2": 236.77789136202625,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-078"
+      ],
+      "outsidePreviousCoverageM2": 7.119848601747775e-12
+    },
+    {
+      "id": "1827",
+      "sourceRecord": 79,
+      "areaM2": 285.26244186760164,
+      "insideInterventionM2": 80.83100530051259,
+      "overlaps": [
+        {
+          "previousId": "PA-079",
+          "areaM2": 285.26244186760164,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-079"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1820",
+      "sourceRecord": 80,
+      "areaM2": 213.15427441784186,
+      "insideInterventionM2": 45.13810856090281,
+      "overlaps": [
+        {
+          "previousId": "PA-080",
+          "areaM2": 213.1542744178419,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-080"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1774",
+      "sourceRecord": 81,
+      "areaM2": 4542.777046341953,
+      "insideInterventionM2": 7.308201409198963,
+      "overlaps": [
+        {
+          "previousId": "PA-081",
+          "areaM2": 4542.777046341954,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-081"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1731",
+      "sourceRecord": 82,
+      "areaM2": 1359.9491991178857,
+      "insideInterventionM2": 342.13896356323005,
+      "overlaps": [
+        {
+          "previousId": "PA-082",
+          "areaM2": 1359.9491991178854,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-082"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1755",
+      "sourceRecord": 83,
+      "areaM2": 124.80880487724168,
+      "insideInterventionM2": 0.00012729517592275673,
+      "overlaps": [
+        {
+          "previousId": "PA-083",
+          "areaM2": 124.80880487724166,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-083"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1757",
+      "sourceRecord": 84,
+      "areaM2": 137.75382377290353,
+      "insideInterventionM2": 0.00010177549155348254,
+      "overlaps": [
+        {
+          "previousId": "PA-084",
+          "areaM2": 137.75382377290353,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-084"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1738",
+      "sourceRecord": 85,
+      "areaM2": 226.06182813109143,
+      "insideInterventionM2": 3.159705924631081e-05,
+      "overlaps": [
+        {
+          "previousId": "PA-085",
+          "areaM2": 226.06182813109143,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-085"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1768",
+      "sourceRecord": 86,
+      "areaM2": 163.12313574845146,
+      "insideInterventionM2": 19.206957774275125,
+      "overlaps": [
+        {
+          "previousId": "PA-086",
+          "areaM2": 163.12313574845146,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-086"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1767",
+      "sourceRecord": 87,
+      "areaM2": 1436.2845303428016,
+      "insideInterventionM2": 64.40393866573619,
+      "overlaps": [
+        {
+          "previousId": "PA-087",
+          "areaM2": 1436.2845303428016,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-087"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1751",
+      "sourceRecord": 88,
+      "areaM2": 294.1408058303799,
+      "insideInterventionM2": 7.484667975214134e-07,
+      "overlaps": [
+        {
+          "previousId": "PA-088",
+          "areaM2": 294.14080583038003,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-088"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1752",
+      "sourceRecord": 89,
+      "areaM2": 198.4576229721331,
+      "insideInterventionM2": 0.8607422306039098,
+      "overlaps": [
+        {
+          "previousId": "PA-089",
+          "areaM2": 198.45762297213312,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-089"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1739",
+      "sourceRecord": 90,
+      "areaM2": 161.9365802109502,
+      "insideInterventionM2": 0.311432717129017,
+      "overlaps": [
+        {
+          "previousId": "PA-090",
+          "areaM2": 161.9365802109502,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-090"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1749",
+      "sourceRecord": 91,
+      "areaM2": 201.6774236400615,
+      "insideInterventionM2": 33.50719869120915,
+      "overlaps": [
+        {
+          "previousId": "PA-091",
+          "areaM2": 201.6774236400615,
+          "previousState": "Pendiente Diseño"
+        },
+        {
+          "previousId": "PA-149",
+          "areaM2": 0.08037203265616383,
+          "previousState": ""
+        }
+      ],
+      "geometricMatches": [
+        "PA-091"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1753",
+      "sourceRecord": 92,
+      "areaM2": 193.28371805479085,
+      "insideInterventionM2": 0.8498157389322308,
+      "overlaps": [
+        {
+          "previousId": "PA-092",
+          "areaM2": 193.28371805479085,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-092"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1737",
+      "sourceRecord": 93,
+      "areaM2": 260.0863550933964,
+      "insideInterventionM2": 3.058454159877858,
+      "overlaps": [
+        {
+          "previousId": "PA-093",
+          "areaM2": 260.0863550933964,
+          "previousState": "Permiso suscrito"
+        },
+        {
+          "previousId": "PA-094",
+          "areaM2": 0.012565929796218131,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-093"
+      ],
+      "outsidePreviousCoverageM2": 2.5985215194190446e-10
+    },
+    {
+      "id": "1736",
+      "sourceRecord": 94,
+      "areaM2": 178.43566328215417,
+      "insideInterventionM2": 2.917111214169253,
+      "overlaps": [
+        {
+          "previousId": "PA-093",
+          "areaM2": 0.012565929796214514,
+          "previousState": "Permiso suscrito"
+        },
+        {
+          "previousId": "PA-094",
+          "areaM2": 178.43566328215417,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-094"
+      ],
+      "outsidePreviousCoverageM2": 3.476436916116654e-10
+    },
+    {
+      "id": "1747",
+      "sourceRecord": 95,
+      "areaM2": 149.82192285815884,
+      "insideInterventionM2": 32.67813815069985,
+      "overlaps": [
+        {
+          "previousId": "PA-095",
+          "areaM2": 149.82192285815884,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-095"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1758",
+      "sourceRecord": 96,
+      "areaM2": 141.73553333037458,
+      "insideInterventionM2": 0.15978553862223804,
+      "overlaps": [
+        {
+          "previousId": "PA-096",
+          "areaM2": 141.73553333037458,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-096"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1744",
+      "sourceRecord": 97,
+      "areaM2": 120.8980742101069,
+      "insideInterventionM2": 36.29831524099851,
+      "overlaps": [
+        {
+          "previousId": "PA-097",
+          "areaM2": 120.89807421010688,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-097"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1750",
+      "sourceRecord": 98,
+      "areaM2": 185.52330850114214,
+      "insideInterventionM2": 22.754601094598033,
+      "overlaps": [
+        {
+          "previousId": "PA-098",
+          "areaM2": 185.5233085011421,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-098"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1740",
+      "sourceRecord": 99,
+      "areaM2": 220.4013749439416,
+      "insideInterventionM2": 88.12315814510978,
+      "overlaps": [
+        {
+          "previousId": "PA-099",
+          "areaM2": 220.4013749439416,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-099"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1756",
+      "sourceRecord": 100,
+      "areaM2": 142.9963443821987,
+      "insideInterventionM2": 2.6041812666940642e-05,
+      "overlaps": [
+        {
+          "previousId": "PA-100",
+          "areaM2": 142.99634438219869,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-100"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1742",
+      "sourceRecord": 101,
+      "areaM2": 116.03294680116356,
+      "insideInterventionM2": 38.07136183612954,
+      "overlaps": [
+        {
+          "previousId": "PA-101",
+          "areaM2": 116.03294680116356,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-101"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1735",
+      "sourceRecord": 102,
+      "areaM2": 207.6749200751635,
+      "insideInterventionM2": 67.87946588666641,
+      "overlaps": [
+        {
+          "previousId": "PA-102",
+          "areaM2": 207.67492007516356,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-102"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1745",
+      "sourceRecord": 103,
+      "areaM2": 123.64678216392116,
+      "insideInterventionM2": 35.73353289394742,
+      "overlaps": [
+        {
+          "previousId": "PA-103",
+          "areaM2": 123.64678216392117,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-103"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1733",
+      "sourceRecord": 104,
+      "areaM2": 158.32080128598457,
+      "insideInterventionM2": 0.29418151435555434,
+      "overlaps": [
+        {
+          "previousId": "PA-104",
+          "areaM2": 158.3208012859846,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-104"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1734",
+      "sourceRecord": 105,
+      "areaM2": 180.3858103781587,
+      "insideInterventionM2": 30.52355371309575,
+      "overlaps": [
+        {
+          "previousId": "PA-105",
+          "areaM2": 180.38581037815874,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-105"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1741",
+      "sourceRecord": 106,
+      "areaM2": 113.24694522271655,
+      "insideInterventionM2": 38.5540581646828,
+      "overlaps": [
+        {
+          "previousId": "PA-106",
+          "areaM2": 113.24694522271655,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-106"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1732",
+      "sourceRecord": 107,
+      "areaM2": 197.87762637085225,
+      "insideInterventionM2": 42.58189112551344,
+      "overlaps": [
+        {
+          "previousId": "PA-107",
+          "areaM2": 197.87762637085225,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-107"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1746",
+      "sourceRecord": 108,
+      "areaM2": 146.82990854123534,
+      "insideInterventionM2": 33.78296379162121,
+      "overlaps": [
+        {
+          "previousId": "PA-108",
+          "areaM2": 146.82990854123537,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-108"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1743",
+      "sourceRecord": 109,
+      "areaM2": 118.49716458788025,
+      "insideInterventionM2": 37.17183517925066,
+      "overlaps": [
+        {
+          "previousId": "PA-109",
+          "areaM2": 118.49716458788022,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-109"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1748",
+      "sourceRecord": 110,
+      "areaM2": 187.41868413519236,
+      "insideInterventionM2": 31.900448188683857,
+      "overlaps": [
+        {
+          "previousId": "PA-110",
+          "areaM2": 187.4186841351924,
+          "previousState": "Pendiente Diseño"
+        }
+      ],
+      "geometricMatches": [
+        "PA-110"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1790",
+      "sourceRecord": 111,
+      "areaM2": 198.87958731133725,
+      "insideInterventionM2": 16.79205330598747,
+      "overlaps": [
+        {
+          "previousId": "PA-111",
+          "areaM2": 198.8795873113373,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-111"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1819",
+      "sourceRecord": 112,
+      "areaM2": 233.26608902502258,
+      "insideInterventionM2": 6.221529575791684,
+      "overlaps": [
+        {
+          "previousId": "PA-112",
+          "areaM2": 233.2660890250226,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-112"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1818",
+      "sourceRecord": 113,
+      "areaM2": 517.3533883747273,
+      "insideInterventionM2": 142.5184266797203,
+      "overlaps": [
+        {
+          "previousId": "PA-113",
+          "areaM2": 517.3533883747272,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [
+        "PA-113"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1754",
+      "sourceRecord": 114,
+      "areaM2": 115.34001114451414,
+      "insideInterventionM2": 0.00023247510040932026,
+      "overlaps": [
+        {
+          "previousId": "PA-114",
+          "areaM2": 115.34001114451412,
+          "previousState": "Pendiente Diseño"
+        },
+        {
+          "previousId": "PA-146",
+          "areaM2": 1.1428277795968036,
+          "previousState": ""
+        }
+      ],
+      "geometricMatches": [
+        "PA-114"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1759",
+      "sourceRecord": 115,
+      "areaM2": 29251.96031409022,
+      "insideInterventionM2": 303.52759608862175,
+      "overlaps": [
+        {
+          "previousId": "PA-115",
+          "areaM2": 29251.96031409022,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-115"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1760",
+      "sourceRecord": 116,
+      "areaM2": 5417.469494439114,
+      "insideInterventionM2": 203.32785800526904,
+      "overlaps": [
+        {
+          "previousId": "PA-116",
+          "areaM2": 5417.469494439116,
+          "previousState": "Puesto a Disposición - Como EP"
+        }
+      ],
+      "geometricMatches": [
+        "PA-116"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1762",
+      "sourceRecord": 117,
+      "areaM2": 2621.674087570121,
+      "insideInterventionM2": 2621.6740875701207,
+      "overlaps": [
+        {
+          "previousId": "PA-072",
+          "areaM2": 8.671972183207968,
+          "previousState": "Puesto a Disposición - Como EP"
+        },
+        {
+          "previousId": "PA-117",
+          "areaM2": 2621.674087570121,
+          "previousState": "En Gestión"
+        }
+      ],
+      "geometricMatches": [
+        "PA-117"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1700",
+      "sourceRecord": 118,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1701",
+      "sourceRecord": 119,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1702",
+      "sourceRecord": 120,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1703",
+      "sourceRecord": 121,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1704",
+      "sourceRecord": 122,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1705",
+      "sourceRecord": 123,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1717",
+      "sourceRecord": 124,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1718",
+      "sourceRecord": 125,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1719",
+      "sourceRecord": 126,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1720",
+      "sourceRecord": 127,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1721",
+      "sourceRecord": 128,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1722",
+      "sourceRecord": 129,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1723",
+      "sourceRecord": 130,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1724",
+      "sourceRecord": 131,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1725",
+      "sourceRecord": 132,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1706",
+      "sourceRecord": 133,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1707",
+      "sourceRecord": 134,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1708",
+      "sourceRecord": 135,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1709",
+      "sourceRecord": 136,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1710",
+      "sourceRecord": 137,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1711",
+      "sourceRecord": 138,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1712",
+      "sourceRecord": 139,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1713",
+      "sourceRecord": 140,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1714",
+      "sourceRecord": 141,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1715",
+      "sourceRecord": 142,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1716",
+      "sourceRecord": 143,
+      "areaM2": 857.5806692847921,
+      "insideInterventionM2": 139.5315496276885,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 857.5806692847921,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [
+        "PA-118",
+        "PA-119",
+        "PA-120",
+        "PA-121",
+        "PA-122",
+        "PA-123",
+        "PA-124",
+        "PA-125",
+        "PA-126",
+        "PA-127",
+        "PA-128",
+        "PA-129",
+        "PA-130",
+        "PA-131",
+        "PA-132",
+        "PA-133",
+        "PA-134",
+        "PA-135",
+        "PA-136",
+        "PA-137",
+        "PA-138",
+        "PA-139",
+        "PA-140",
+        "PA-141",
+        "PA-142",
+        "PA-143"
+      ],
+      "outsidePreviousCoverageM2": 0.0
+    },
+    {
+      "id": "1700 - 1725",
+      "sourceRecord": 144,
+      "areaM2": 133.52458470347972,
+      "insideInterventionM2": 126.72139786754032,
+      "overlaps": [
+        {
+          "previousId": "PA-118",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-119",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-120",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-121",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-122",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-123",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-124",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-125",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-126",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-127",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-128",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-129",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-130",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-131",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-132",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-133",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-134",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-135",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-136",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-137",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-138",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-139",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-140",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-141",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-142",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        },
+        {
+          "previousId": "PA-143",
+          "areaM2": 133.52458465718456,
+          "previousState": "Puesto a Disposición"
+        }
+      ],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 4.6730673534967906e-08
+    },
+    {
+      "id": "1634",
+      "sourceRecord": 145,
+      "areaM2": 188.69410436450883,
+      "insideInterventionM2": 10.78022777623789,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 188.69410436450883
+    },
+    {
+      "id": "1628",
+      "sourceRecord": 146,
+      "areaM2": 126.41791413068233,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 126.41791413068235
+    },
+    {
+      "id": "1640",
+      "sourceRecord": 147,
+      "areaM2": 235.30127460023817,
+      "insideInterventionM2": 3.4643902622500753,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 235.30127460023814
+    },
+    {
+      "id": "1606",
+      "sourceRecord": 148,
+      "areaM2": 159.24181812552948,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 159.24181812552948
+    },
+    {
+      "id": "1605",
+      "sourceRecord": 149,
+      "areaM2": 161.66065265071776,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 161.6606526507178
+    },
+    {
+      "id": "1639",
+      "sourceRecord": 150,
+      "areaM2": 275.89464866762296,
+      "insideInterventionM2": 15.721858824850893,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 275.89464866762296
+    },
+    {
+      "id": "1638",
+      "sourceRecord": 151,
+      "areaM2": 170.19934260817794,
+      "insideInterventionM2": 0.12006732202268312,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 170.19934260817797
+    },
+    {
+      "id": "1601",
+      "sourceRecord": 152,
+      "areaM2": 157.95677202926618,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 157.9567720292662
+    },
+    {
+      "id": "1604",
+      "sourceRecord": 153,
+      "areaM2": 160.65641876309803,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 160.65641876309803
+    },
+    {
+      "id": "1631",
+      "sourceRecord": 154,
+      "areaM2": 53.58795859366185,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 53.58795859366185
+    },
+    {
+      "id": "1607",
+      "sourceRecord": 155,
+      "areaM2": 159.3940110574612,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 159.3940110574612
+    },
+    {
+      "id": "1635",
+      "sourceRecord": 156,
+      "areaM2": 146.904457596806,
+      "insideInterventionM2": 0.00312605944965952,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 146.90445759680603
+    },
+    {
+      "id": "1636",
+      "sourceRecord": 157,
+      "areaM2": 317.9201259541743,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 317.9201259541742
+    },
+    {
+      "id": "1608",
+      "sourceRecord": 158,
+      "areaM2": 156.95019855164267,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 156.95019855164267
+    },
+    {
+      "id": "1600",
+      "sourceRecord": 159,
+      "areaM2": 160.22027129727024,
+      "insideInterventionM2": 1.0037806237278672e-05,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 160.22027129727027
+    },
+    {
+      "id": "1602",
+      "sourceRecord": 160,
+      "areaM2": 161.04426406454027,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 161.04426406454027
+    },
+    {
+      "id": "1630",
+      "sourceRecord": 161,
+      "areaM2": 61.13707405060284,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 61.137074050602855
+    },
+    {
+      "id": "1627",
+      "sourceRecord": 162,
+      "areaM2": 143.0595458317894,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 143.0595458317894
+    },
+    {
+      "id": "1625",
+      "sourceRecord": 163,
+      "areaM2": 126.05323419884326,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 126.05323419884327
+    },
+    {
+      "id": "1603",
+      "sourceRecord": 164,
+      "areaM2": 158.63683265873848,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 158.63683265873846
+    },
+    {
+      "id": "1623",
+      "sourceRecord": 165,
+      "areaM2": 315.10321539263884,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 315.1032153926388
+    },
+    {
+      "id": "1622",
+      "sourceRecord": 166,
+      "areaM2": 353.49935568086096,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 353.49935568086096
+    },
+    {
+      "id": "1629",
+      "sourceRecord": 167,
+      "areaM2": 108.36611345155933,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 108.36611345155933
+    },
+    {
+      "id": "1624",
+      "sourceRecord": 168,
+      "areaM2": 163.3177452851993,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 163.31774528519927
+    },
+    {
+      "id": "1633",
+      "sourceRecord": 169,
+      "areaM2": 140.6560420514336,
+      "insideInterventionM2": 2.583319928770515,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 140.6560420514336
+    },
+    {
+      "id": "1609",
+      "sourceRecord": 170,
+      "areaM2": 172.17878696015885,
+      "insideInterventionM2": 0.03464130102709645,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 172.17878696015887
+    },
+    {
+      "id": "1626",
+      "sourceRecord": 171,
+      "areaM2": 220.50592102234177,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 220.50592102234177
+    },
+    {
+      "id": "1637",
+      "sourceRecord": 172,
+      "areaM2": 409.72114971481886,
+      "insideInterventionM2": 0.09915559916137384,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 409.7211497148189
+    },
+    {
+      "id": "1659",
+      "sourceRecord": 173,
+      "areaM2": 258.8468076049541,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 258.8468076049541
+    },
+    {
+      "id": "1643",
+      "sourceRecord": 174,
+      "areaM2": 208.79136272291538,
+      "insideInterventionM2": 7.545283583363906,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 208.7913627229154
+    },
+    {
+      "id": "1650",
+      "sourceRecord": 175,
+      "areaM2": 175.7113431545746,
+      "insideInterventionM2": 2.9744565410465604,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 175.71134315457456
+    },
+    {
+      "id": "1641",
+      "sourceRecord": 176,
+      "areaM2": 371.7842063337279,
+      "insideInterventionM2": 1.2056274312538053,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 371.78420633372775
+    },
+    {
+      "id": "1658",
+      "sourceRecord": 177,
+      "areaM2": 171.99952165343586,
+      "insideInterventionM2": 9.737335709553598,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 171.9995216534359
+    },
+    {
+      "id": "1670",
+      "sourceRecord": 178,
+      "areaM2": 235.27224157788393,
+      "insideInterventionM2": 6.554956383142635,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 235.2722415778839
+    },
+    {
+      "id": "1644",
+      "sourceRecord": 179,
+      "areaM2": 388.0458613134507,
+      "insideInterventionM2": 7.793023826876936,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 388.0458613134507
+    },
+    {
+      "id": "1669",
+      "sourceRecord": 180,
+      "areaM2": 297.3964172407962,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 297.3964172407962
+    },
+    {
+      "id": "1660",
+      "sourceRecord": 181,
+      "areaM2": 248.07514681629772,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681629775
+    },
+    {
+      "id": "1651",
+      "sourceRecord": 182,
+      "areaM2": 117.86700169628337,
+      "insideInterventionM2": 14.491900108552867,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 117.86700169628335
+    },
+    {
+      "id": "1642",
+      "sourceRecord": 183,
+      "areaM2": 203.97315355824955,
+      "insideInterventionM2": 5.8908281597806145,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 203.97315355824958
+    },
+    {
+      "id": "1657",
+      "sourceRecord": 184,
+      "areaM2": 304.37528040281325,
+      "insideInterventionM2": 24.141207380057548,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 304.37528040281325
+    },
+    {
+      "id": "1619",
+      "sourceRecord": 185,
+      "areaM2": 112.78862955488626,
+      "insideInterventionM2": 0.00047434517887254095,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 112.78862955488626
+    },
+    {
+      "id": "1620",
+      "sourceRecord": 186,
+      "areaM2": 164.17285044605848,
+      "insideInterventionM2": 22.05737242660288,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 164.17285044605848
+    },
+    {
+      "id": "1621",
+      "sourceRecord": 187,
+      "areaM2": 111.59232612279654,
+      "insideInterventionM2": 41.497725392505494,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 111.59232612279652
+    },
+    {
+      "id": "1656",
+      "sourceRecord": 188,
+      "areaM2": 160.7040237236587,
+      "insideInterventionM2": 66.84487706321623,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 160.70402372365865
+    },
+    {
+      "id": "1655",
+      "sourceRecord": 189,
+      "areaM2": 15.216285639640372,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 15.216285639640374
+    },
+    {
+      "id": "1610",
+      "sourceRecord": 190,
+      "areaM2": 10.983410026424623,
+      "insideInterventionM2": 9.244631929521015e-06,
+      "overlaps": [
+        {
+          "previousId": "PA-070",
+          "areaM2": 0.679014011480741,
+          "previousState": "Permiso suscrito"
+        }
+      ],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 10.304396014971935
+    },
+    {
+      "id": "1611",
+      "sourceRecord": 191,
+      "areaM2": 14.747690370517153,
+      "insideInterventionM2": 0.12881405439143556,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 14.747690370517155
+    },
+    {
+      "id": "1612",
+      "sourceRecord": 192,
+      "areaM2": 87.64189211880178,
+      "insideInterventionM2": 60.53960662688442,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 87.64189211880179
+    },
+    {
+      "id": "1613",
+      "sourceRecord": 193,
+      "areaM2": 51.37252060904584,
+      "insideInterventionM2": 29.03445500292042,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 51.37252060904585
+    },
+    {
+      "id": "1614",
+      "sourceRecord": 194,
+      "areaM2": 66.54968431435985,
+      "insideInterventionM2": 66.00140486178068,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 66.54968431435985
+    },
+    {
+      "id": "1615",
+      "sourceRecord": 195,
+      "areaM2": 142.2885193910726,
+      "insideInterventionM2": 142.2885193910726,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 142.2885193910726
+    },
+    {
+      "id": "1671",
+      "sourceRecord": 196,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1617",
+      "sourceRecord": 197,
+      "areaM2": 48.366101773512376,
+      "insideInterventionM2": 10.691008283046916,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 48.36610177351237
+    },
+    {
+      "id": "1618",
+      "sourceRecord": 198,
+      "areaM2": 162.98765303931665,
+      "insideInterventionM2": 52.29708940921161,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 162.9876530393167
+    },
+    {
+      "id": "1632",
+      "sourceRecord": 199,
+      "areaM2": 7.100972815896366,
+      "insideInterventionM2": 1.2175011754891707,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 7.100972815896367
+    },
+    {
+      "id": "1672",
+      "sourceRecord": 200,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1673",
+      "sourceRecord": 201,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1674",
+      "sourceRecord": 202,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1675",
+      "sourceRecord": 203,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1676",
+      "sourceRecord": 204,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1677",
+      "sourceRecord": 205,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1678",
+      "sourceRecord": 206,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1679",
+      "sourceRecord": 207,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1680",
+      "sourceRecord": 208,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1681",
+      "sourceRecord": 209,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1682",
+      "sourceRecord": 210,
+      "areaM2": 227.5005895897483,
+      "insideInterventionM2": 33.381300462147,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 227.5005895897483
+    },
+    {
+      "id": "1661",
+      "sourceRecord": 211,
+      "areaM2": 248.07514681629772,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681629775
+    },
+    {
+      "id": "1662",
+      "sourceRecord": 212,
+      "areaM2": 248.07514681629772,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681629775
+    },
+    {
+      "id": "1663",
+      "sourceRecord": 213,
+      "areaM2": 248.07514681629772,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681629775
+    },
+    {
+      "id": "1664",
+      "sourceRecord": 214,
+      "areaM2": 248.07514681629772,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681629775
+    },
+    {
+      "id": "1665",
+      "sourceRecord": 215,
+      "areaM2": 248.07514681629772,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681629775
+    },
+    {
+      "id": "1666",
+      "sourceRecord": 216,
+      "areaM2": 248.07514681561523,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681561526
+    },
+    {
+      "id": "1667",
+      "sourceRecord": 217,
+      "areaM2": 248.07514681561523,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681561526
+    },
+    {
+      "id": "1668",
+      "sourceRecord": 218,
+      "areaM2": 248.07514681561523,
+      "insideInterventionM2": 0.0,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 248.07514681561526
+    },
+    {
+      "id": "1652",
+      "sourceRecord": 219,
+      "areaM2": 117.86700169638256,
+      "insideInterventionM2": 14.491900108540024,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 117.86700169638253
+    },
+    {
+      "id": "1653",
+      "sourceRecord": 220,
+      "areaM2": 117.86700169638256,
+      "insideInterventionM2": 14.491900108540024,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 117.86700169638253
+    },
+    {
+      "id": "1654",
+      "sourceRecord": 221,
+      "areaM2": 117.86700169638256,
+      "insideInterventionM2": 14.491900108540024,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 117.86700169638253
+    },
+    {
+      "id": "1645",
+      "sourceRecord": 222,
+      "areaM2": 388.04586131389544,
+      "insideInterventionM2": 7.793023826876936,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 388.04586131389544
+    },
+    {
+      "id": "1646",
+      "sourceRecord": 223,
+      "areaM2": 388.04586131389544,
+      "insideInterventionM2": 7.793023826876936,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 388.04586131389544
+    },
+    {
+      "id": "1647",
+      "sourceRecord": 224,
+      "areaM2": 388.04586131389544,
+      "insideInterventionM2": 7.793023826876936,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 388.04586131389544
+    },
+    {
+      "id": "1648",
+      "sourceRecord": 225,
+      "areaM2": 388.04586131389544,
+      "insideInterventionM2": 7.793023826876936,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 388.04586131389544
+    },
+    {
+      "id": "1649",
+      "sourceRecord": 226,
+      "areaM2": 388.04586131389544,
+      "insideInterventionM2": 7.793023826876936,
+      "overlaps": [],
+      "geometricMatches": [],
+      "outsidePreviousCoverageM2": 388.04586131389544
+    }
+  ]
+}
