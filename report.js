@@ -122,14 +122,13 @@ async function ueReport(ctx){
   doc.h2('1 · Avance de las actividades');summarize(doc,recs,ctx);
   doc.h2('2 · Localización y ficha');doc.ensure(172);
   const y0=doc.y,ow=250,oh=150;overviewMap(doc,ctx,{x:M,y:y0,w:ow,h:oh,hl,box:fitView(box,W-2*M,{hMax:255,hMin:190}).view});
-  const fh=doc.kv(entries.flatMap(u=>[[entries.length>1?`UE (${tramoName(u.wf)})`:'UE',`${u.id} · ${kindName(u.kind)}`],['Etiqueta en la fuente',u.label],['Avance reportado (E/P)',`${u.value??'Sin porcentaje reportado'} · literal del Excel`],['Celda / rango',`${u.source} · ${u.range}`]]).concat([['Apoyos del tramo',sups.length?`${sups.length}: ${sups[0].support} (${sups[0].abscissa}) a ${sups.at(-1).support} (${sups.at(-1).abscissa})`:'Sin apoyos']]),{x:M+260,w:W-2*M-260,lw:100,advance:false});
+  const fh=doc.kv([...entries.flatMap(u=>[[entries.length>1?`UE (${tramoName(u.wf)})`:'UE',`${u.id} · ${kindName(u.kind)}`],['Etiqueta',u.label],['Avance reportado (E/P)',`${u.value??'Sin porcentaje reportado'} · literal del Excel`]]),['Tramo',wfIds.map(tramoName).join(' / ')],['Apoyos',sups.length?`${sups.length}: ${sups[0].support} (${sups[0].abscissa}) a ${sups.at(-1).support} (${sups.at(-1).abscissa})`:'Sin apoyos']],{x:M+260,w:W-2*M-260,lw:110,advance:false});
   doc.y=y0+Math.max(oh,fh)+4;doc.legend([['ep','UE'],['focus','Apoyos de la UE'],['axis','Eje de la línea'],['station','Estación']]);
   detailMap(doc,ctx,'3 · Detalle territorial',box,hl);
   doc.legend([['ep','UE espacio público'],['mv','UE malla vial (referencial)'],['focus','Tramo de apoyos de la UE'],[FREE_C,'Zona libre en ambos sentidos'],[FREE_PART,'Zona libre en un sentido'],['support','Apoyo'],...BASE_LEGEND]);doc.p(MAP_NOTE,{size:7});
   for(const wf of wfIds){doc.h2('4 · Matriz de seguimiento'+(wfIds.length>1?` · ${tramoName(wf)}`:''));sheetMatrix(doc,ctx,wf,sups.filter(s=>s.wf===wf))}
   for(const wf of wfIds)freeSection(doc,ctx,'5 · Zonas libres para ejecución de obras superficiales'+(wfIds.length>1?` · ${tramoName(wf)}`:''),sups.filter(s=>s.wf===wf));
-  doc.h2('6 · Estado por apoyo');supportTable(doc,recs,ctx);
-  doc.p('La selección usa los rangos de columnas del Excel. EP y MV pueden compartir apoyos: sus subtotales no se suman entre sí ni asignan cantidades contractuales.');
+  doc.p('La selección usa los rangos de columnas del Excel. EP y MV pueden compartir apoyos: sus subtotales no se suman entre sí ni asignan cantidades contractuales.',{size:7});
   return doc.bytes()}
 
 async function tramoReport(ctx){
